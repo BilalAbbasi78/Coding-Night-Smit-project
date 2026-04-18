@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mock Interview Support</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #f3efe7, #e8ddcc);
+      padding: 40px;
+      color: #1f2d2b;
+    }
+
+    /* HEADER */
+    .header {
+      background: linear-gradient(135deg, #1d2b2a, #243a37);
+      color: white;
+      border-radius: 20px;
+      padding: 40px;
+      margin-bottom: 30px;
+    }
+
+    .header small {
+      opacity: 0.7;
+      letter-spacing: 1px;
+    }
+
+    .tags {
+      margin: 10px 0;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(0, 255, 170, 0.15);
+      color: #00d084;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-right: 8px;
+    }
+
+    .header h1 {
+      font-size: 42px;
+      margin: 15px 0;
+      font-weight: 700;
+    }
+
+    .header p {
+      opacity: 0.8;
+    }
+
+    /* LAYOUT */
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 25px;
+    }
+
+    /* CARDS */
+    .card {
+      background: #f6f3ee;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    /* AI SUMMARY */
+    .summary-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 15px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #00a884;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .badges .badge {
+      background: #e3e1db;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      margin-right: 8px;
+    }
+
+    /* ACTIONS */
+    .actions button {
+      padding: 12px 20px;
+      border-radius: 25px;
+      border: none;
+      margin-right: 10px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .btn-primary {
+      background: #1bbf9b;
+      color: white;
+    }
+
+    .btn-secondary {
+      background: #e6e3dc;
+    }
+
+    /* RIGHT PANEL */
+    .helper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 15px;
+      padding: 15px;
+      border-radius: 15px;
+      background: #ffffff;
+    }
+
+    .helper-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .helper-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: orange;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .trust {
+      background: #e6f5f0;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    /* NAV BAR FAKE */
+    .navbar {
+      /* position: absolute; */
+      top: 280px;
+      /* left: 50%; */
+      /* transform: translateX(-50%); */
+      /* width: 80%; */
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      padding: 15px 30px;
+      border-radius: 15px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+    }
+
+    .nav-links span {
+      margin-left: 25px;
+      color: #666;
+      cursor: pointer;
+      text-decoration: none;
+
+    }
+    nav{
+      padding: 20px;
+      background-color: #00a884;
+    }
+
+    .nav-links span a {
+      text-decoration: none;
+    }
+    a{
+      text-decoration: none;
+      
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+    a{
+      text-decoration: none;
+      color: black;
+    }
+  </style>
+</head>
+
+<body>
+   <div class="navbar">
+   <div>HelpHub AI</div>
+   <div>Dashboard &nbsp;&nbsp;<a href="feed.html">Explore</a> &nbsp;&nbsp; <a href="mess.html">Messages</a></div>
+ </div>
+  <!-- <nav> -->
+
+    <!-- <div class="nav-links"> -->
+      <!-- <a href="request.html"><span>Dashboard</span></a> -->
+      <!-- <a href="#"><span>Explore</span></a> -->
+      <!-- <a href="#"><span>Leaderboard</span></a> -->
+      <!-- <a href="#"><span>Notifications</span></a> -->
+    <!-- </div> -->
+  <!-- </nav> -->
+
+  <div class="header">
+    <small>REQUEST DETAIL</small>
+    <div class="tags">
+      <span class="tag">Career</span>
+      <span class="tag">Low</span>
+      <span class="tag">Solved</span>
+    </div>
+
+    <h1>Need mock interview support for internship applications</h1>
+    <p>Applying to frontend internships and need someone to practice behavioral and technical interview questions with
+      me.</p>
+  </div>
+
+ 
+ 
+ 
+ 
+
+  <div class="container">
+
+    <!-- LEFT -->
+    <div>
+      <div class="card">
+        <div class="summary-header">
+          <div class="avatar">H</div>
+          <strong>HelpHub AI</strong>
+        </div>
+        <p>Entry-level frontend interviews.</p>
+
+        <div class="badges" style="margin-top:15px;">
+          <span class="badge">Interview Prep</span>
+          <span class="badge">Career</span>
+          <span class="badge">Frontend</span>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:20px;">
+        <h4 style="margin-bottom:15px;">Actions</h4>
+        <div class="actions">
+          <button class="btn-primary">I can help</button>
+          <button class="btn-secondary">Mark as solved</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div>
+      <div class="card">
+        <h4>People ready to support</h4>
+
+        <div class="helper">
+          <div class="helper-info">
+            <div class="helper-avatar">AK</div>
+            <div>
+              <strong>Ayesha Khan</strong><br />
+              <small>Figma, UI/UX, HTML/CSS</small>
+            </div>
+          </div>
+          <div class="trust">Trust 100%</div>
+        </div>
+
+        <div class="helper">
+          <div class="helper-info">
+            <div class="helper-avatar">HA</div>
+            <div>
+              <strong>Hassan Ali</strong><br />
+              <small>JavaScript, React, Git/GitHub</small>
+            </div>
+          </div>
+          <div class="trust">Trust 88%</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

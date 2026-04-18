@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Notifications UI</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dcded6, #e9d7c3);
+  padding: 40px;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #1f2c2c, #2e3b3a);
+  color: #fff;
+  padding: 45px 50px;
+  border-radius: 22px;
+  position: relative;
+}
+
+.hero small {
+  letter-spacing: 2px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-top: 10px;
+  line-height: 1.2;
+}
+
+/* NAVBAR FLOAT */
+.navbar {
+  position: relative;
+  bottom: 220px;
+  /* bottom: -25px; */
+  /* left: 40px; */
+  /* right: 40px; */
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(10px);
+  padding: 12px 18px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* NAV LEFT */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #2e8b74;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* NAV RIGHT */
+.nav-right span {
+  margin-left: 25px;
+  color: #555;
+  cursor: pointer;
+}
+
+.active {
+  background: #d8ece5;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: #2e8b74;
+  font-weight: 600;
+}
+
+/* CARD */
+.card {
+  background: #f5f2ec;
+  margin-top: 60px;
+  padding: 30px;
+  border-radius: 22px;
+}
+
+.card small {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6b7c76;
+}
+
+.card h2 {
+  font-size: 32px;
+  margin: 10px 0 20px;
+}
+
+/* NOTIFICATION ITEM */
+.item {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.text strong {
+  font-size: 15px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.text span {
+  font-size: 13px;
+  color: #777;
+}
+
+/* BUTTON */
+.status {
+  border: 1px solid #ddd;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #555;
+}
+
+.read {
+  background: #e6f4ef;
+  border: none;
+  color: #2e8b74;
+  font-weight: 600;
+}
+a{
+  text-decoration: none;
+  /* color: black; */
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <small>NOTIFICATIONS</small>
+    <h1>Stay updated on requests, helpers, and trust signals.</h1>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <div class="nav-left">
+        <a href="index.html"><div class="avatar">H</div></a>
+        <strong>HelpHub AI</strong>
+      </div>
+      <div class="nav-right">
+       <a href="dashboard.html"><span>Dashboard</span></a>
+         <a href="feed.html"> <span>Explore</span></a>  
+        <a href="notification.html"><span class="active">Notifications</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CARD -->
+  <div class="card">
+    <small>LIVE UPDATES</small>
+    <h2>Notification feed</h2>
+
+    <div class="item">
+      <div class="text">
+        <strong>"Need help" was marked as solved</strong>
+        <span>Status • Just now</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>Ayesha Khan offered help on "Need help"</strong>
+        <span>Match • Just now</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>Your request "Need help" is now live in the community feed</strong>
+        <span>Request • Just now</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>"Need help making my portfolio responsive before demo day" was marked as solved</strong>
+        <span>Status • Just now</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>"Need help making my portfolio responsive before demo day" was marked as solved</strong>
+        <span>Status • Just now</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>New helper matched to your responsive portfolio request</strong>
+        <span>Match • 12 min ago</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>Your trust score increased after a solved request</strong>
+        <span>Reputation • 1 hr ago</span>
+      </div>
+      <div class="status">Unread</div>
+    </div>
+
+    <div class="item">
+      <div class="text">
+        <strong>AI Center detected rising demand for interview prep</strong>
+        <span>Insight • Today</span>
+      </div>
+      <div class="status read">Read</div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

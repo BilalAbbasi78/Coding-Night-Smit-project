@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Feed UI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: #f4efe7;
+            padding: 30px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* NAV */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+        }
+
+        .logo-circle {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #2bb39a;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+        }
+
+        .nav-links span {
+            margin-left: 25px;
+            color: #666;
+            cursor: pointer;
+        }
+
+        .nav-links .active {
+            color: #2bb39a;
+            font-weight: 600;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            padding: 40px;
+            border-radius: 25px;
+            color: #fff;
+            margin-bottom: 30px;
+        }
+
+        .hero small {
+            letter-spacing: 1px;
+            color: #a0cfc7;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin: 10px 0;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            color: #d0d0d0;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 25px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .section-title {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        /* FILTER */
+        .filter-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .input {
+            background: #f7f7f7;
+            border-radius: 12px;
+            padding: 15px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            color: #777;
+        }
+
+        /* POSTS */
+        .post {
+            background: #fff;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .badges span {
+            background: #eef4f2;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 8px;
+            color: #2d6a63;
+        }
+
+        .badges .red {
+            background: #ffe5e5;
+            color: #d9534f;
+        }
+
+        .badges .green {
+            background: #e6f7f3;
+            color: #2bb39a;
+        }
+
+        .post h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .post p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .btn {
+            background: #f0f0f0;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+        a{
+            text-decoration: none;
+        }
+
+        .tags span {
+            background: #eef4f2;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 6px;
+            color: #2d6a63;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="navbar">
+            <div class="logo">
+                <div class="logo-circle">H</div>
+                <span href="#">HelpHub AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="request.html"><span>Dashboard</span></a>
+                <a href="feed.html"><span>Explore</span></a>
+                <a href="leader-board.html"><span>Leaderboard</span></a>
+                <a href="notification.html"><span>Notifications</span></a>
+            </div>
+        </div>
+
+        <div class="hero">
+            <small>EXPLORE / FEED</small>
+            <h1>Browse help requests with filterable community context.</h1>
+            <p>Filter by category, urgency, skills, and location to surface the best matches.</p>
+        </div>
+
+        <div class="grid">
+
+            <!-- FILTER -->
+            <div class="card">
+                <div class="section-title">FILTERS</div>
+                <div class="filter-title">Refine the feed</div>
+
+                <div>
+                    <small>Category</small>
+                    <div class="input">All categories</div>
+                </div>
+
+                <div>
+                    <small>Urgency</small>
+                    <div class="input">All urgency levels</div>
+                </div>
+
+                <div>
+                    <small>Skills</small>
+                    <div class="input">React, Figma, Git/GitHub</div>
+                </div>
+
+                <div>
+                    <small>Location</small>
+                    <div class="input">Karachi, Lahore, Remote</div>
+                </div>
+            </div>
+
+            <!-- POSTS -->
+            <div>
+
+                <div class="post">
+                    <div class="badges">
+                        <span>Web Development</span>
+                        <span class="red">High</span>
+                        <span class="green">Solved</span>
+                    </div>
+                    <h3>Need help</h3>
+                    <p>help needed</p>
+                    <div class="meta">
+                        <span>Ayesha Khan • Karachi</span>
+                        <a href="request.html"> <button class="btn">Open details</button></a>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="badges">
+                        <span>Web Development</span>
+                        <span class="red">High</span>
+                        <span class="green">Solved</span>
+                    </div>
+                    <h3>Need help making my portfolio responsive before demo day</h3>
+                    <p>My HTML/CSS portfolio breaks on tablets and I need layout guidance.</p>
+                    <div class="tags">
+                        <span>HTML/CSS</span><span>Responsive</span><span>Portfolio</span>
+                    </div>
+                    <div class="meta">
+                        <span>Sara Noor • Karachi</span>
+                        <a href="request.html"><button class="btn">Open details</button></a>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="badges">
+                        <span>Design</span>
+                        <span>Medium</span>
+                        <span>Open</span>
+                    </div>
+                    <h3>Looking for Figma feedback on a volunteer event poster</h3>
+                    <p>I have a draft poster and want better hierarchy and spacing.</p>
+                    <div class="tags">
+                        <span>Figma</span><span>Poster</span><span>Design Review</span>
+                    </div>
+                    <div class="meta">
+                        <span>Ayesha Khan • Lahore</span>
+                        <a href="request.html"> <button class="btn">Open details</button></a>
+                    </div>
+                </div>
+
+                <div class="post">
+                    <div class="badges">
+                        <span>Career</span>
+                        <span>Low</span>
+                        <span class="green">Solved</span>
+                    </div>
+                    <h3>Need mock interview support for internship applications</h3>
+                    <p>Applying to frontend internships and need interview practice.</p>
+                    <div class="tags">
+                        <span>Interview Prep</span><span>Career</span><span>Frontend</span>
+                    </div>
+                    <div class="meta">
+                        <span>Sara Noor • Remote</span>
+                        <a href="request.html"><button class="btn">Open details</button></a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+    \
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+/* :root {
+    --bg-color: #F4F2EE;
+    --card-bg: #FFFDF9;
+    --dark-section: #1E2323;
+    --teal: #14B8A6;
+    --text-black: #111111;
+    --radius-xl: 40px;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Inter', -apple-system, sans-serif;
+    margin: 0;
+    color: var(--text-black);
+}
+
+/* Page Layout */

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Leaderboard UI</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      padding: 40px;
+      background: linear-gradient(135deg, #dcded6, #e9d7c3);
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #1f2c2c, #2e3b3a);
+      color: white;
+      padding: 50px;
+      border-radius: 20px;
+      margin-bottom: 30px;
+    }
+
+    .label {
+      font-size: 12px;
+      letter-spacing: 2px;
+      opacity: 0.7;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin: 15px 0;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      opacity: 0.7;
+    }
+
+    /* CARDS */
+    .cards {
+      display: flex;
+      gap: 20px;
+    }
+
+    .card {
+      flex: 1;
+      background: #f5f2ec;
+      padding: 25px;
+      border-radius: 20px;
+    }
+
+    .section-label {
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: #6b7c76;
+    }
+
+    .card h2 {
+      font-size: 28px;
+      margin: 10px 0 20px;
+    }
+
+    /* USER ROW */
+    .user {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .user-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .green {
+      background: #2e8b74;
+    }
+
+    .dark {
+      background: #2c3e50;
+    }
+
+    .orange {
+      background: #f39c12;
+    }
+
+    .info {
+      margin-left: 10px;
+    }
+
+    .info span {
+      display: block;
+      font-size: 13px;
+      color: #777;
+    }
+
+    .meta {
+      text-align: right;
+    }
+
+    .meta span {
+      font-size: 12px;
+      color: #777;
+    }
+
+    /* PROGRESS */
+    .progress {
+      height: 6px;
+      border-radius: 10px;
+      background: linear-gradient(to right, #f39c12, #2e8b74);
+      margin-top: 8px;
+    }
+
+    .big {
+      height: 8px;
+      margin-bottom: 20px;
+    }
+
+    /* BADGES */
+    .badge {
+      background: white;
+      padding: 15px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+
+    .badge span {
+      font-size: 13px;
+      color: #777;
+      display: block;
+      margin-top: 4px;
+
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 30px;
+    }
+
+    .nav-links span {
+      margin-left: 25px;
+      color: #666;
+      cursor: pointer;
+
+    }
+
+    .nav-links .active {
+      color: #2bb39a;
+      font-weight: 600;
+
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      text-align: center;
+      padding: 15px 30px;
+      align-items: center;
+    }
+
+    a {
+      text-decoration: none;
+
+    }
+  </style>
+
+</head>
+
+<body>
+  <div class="nav-links">
+    <a href="request.html"><span>Dashboard</span></a>
+    <a href="feed.html"><span>Explore</span></a>
+    <a href=""><span>Leaderboard</span></a>
+
+  </div>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="label">LEADERBOARD</div>
+      <h1>Recognize the people who keep the community moving.</h1>
+      <p>Trust score, contribution count, and badges create visible momentum for reliable helpers.</p>
+    </div>
+
+    <!-- CARDS -->
+    <div class="cards">
+
+      <!-- LEFT -->
+      <div class="card">
+        <div class="section-label">TOP HELPERS</div>
+        <h2>Rankings</h2>
+
+        <div class="user">
+          <div class="user-left">
+            <div class="avatar green">H</div>
+            <div class="info">
+              <strong>HelpHub AI</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="user">
+          <div class="user-left">
+            <div class="avatar dark">HA</div>
+            <div class="info">
+              <strong>#2 Hassan Ali</strong>
+              <span>JavaScript, React, Git/GitHub</span>
+            </div>
+          </div>
+          <div class="meta">
+            <strong>88%</strong><br>
+            <span>24 contributions</span>
+          </div>
+        </div>
+
+        <div class="user">
+          <div class="user-left">
+            <div class="avatar orange">SN</div>
+            <div class="info">
+              <strong>#3 Sara Noor</strong>
+              <span>Python, Data Analysis</span>
+            </div>
+          </div>
+          <div class="meta">
+            <strong>74%</strong><br>
+            <span>11 contributions</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="card">
+        <div class="section-label">BADGE SYSTEM</div>
+        <h2>Trust and achievement</h2>
+
+        <div class="progress big"></div>
+
+        <div class="badge">
+          <strong>Hassan Ali</strong>
+          <span>Code Rescuer • Bug Hunter</span>
+          <div class="progress"></div>
+        </div>
+
+        <div class="badge">
+          <strong>Sara Noor</strong>
+          <span>Community Voice</span>
+          <div class="progress"></div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HelpHub Messaging</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #efeae2, #e6dccd);
+      padding: 30px 60px;
+      color: #222;
+    }
+
+    /* HEADER */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: #1b9c85;
+      border-radius: 12px;
+      color: white;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #555;
+      font-weight: 500;
+    }
+
+    .nav .active {
+      background: #dfe7e3;
+      padding: 8px 16px;
+      border-radius: 20px;
+      color: #1b9c85;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, #1f2e2b, #243937);
+      color: white;
+      padding: 50px 60px;
+      border-radius: 28px;
+      margin-bottom: 40px;
+    }
+
+    .hero small {
+      letter-spacing: 2px;
+      opacity: 0.7;
+      font-size: 12px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin: 15px 0;
+      line-height: 1.1;
+    }
+
+    .hero p {
+      opacity: 0.8;
+    }
+
+    /* MAIN GRID */
+    .container {
+      display: flex;
+      gap: 30px;
+    }
+
+    /* LEFT PANEL */
+    .left {
+      flex: 1;
+      background: #f3eee7;
+      border-radius: 28px;
+      padding: 35px;
+    }
+
+    .left small {
+      letter-spacing: 2px;
+      font-size: 12px;
+      color: #2f6f63;
+    }
+
+    .left h2 {
+      font-size: 36px;
+      margin: 10px 0 25px;
+    }
+
+    /* MESSAGE CARD */
+    .card {
+      background: #f7f4ef;
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .card strong {
+      font-size: 14px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #666;
+      margin-top: 6px;
+      max-width: 85%;
+    }
+
+    .time {
+      background: #dfe7e3;
+      color: #1b9c85;
+      padding: 10px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      text-align: center;
+      font-weight: 600;
+    }
+
+    /* RIGHT PANEL */
+    .right {
+      width: 420px;
+      background: #f3eee7;
+      border-radius: 28px;
+      padding: 35px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+    }
+
+    .right small {
+      letter-spacing: 2px;
+      font-size: 12px;
+      color: #2f6f63;
+    }
+
+    .right h2 {
+      font-size: 36px;
+      margin: 10px 0 20px;
+    }
+
+    /* FORM */
+    label {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 6px;
+      color: #555;
+    }
+
+    select,
+    textarea {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    /* BUTTON */
+    button {
+      width: 100%;
+      padding: 14px;
+      border-radius: 30px;
+      border: none;
+      background: linear-gradient(90deg, #1b9c85, #2fc1a5);
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.95;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">H</div>
+      <strong>HelpHub AI</strong>
+    </div>
+
+    <div class="nav">
+      <a href="index.html">Dashboard</a>
+      <a href="join.html">Explore</a>
+      <a href="mess.html" class="active">Messages</a>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <small>INTERACTION / MESSAGING</small>
+    <h1>Keep support moving through direct communication.</h1>
+    <p>Basic messaging gives helpers and requesters a clear follow-up path once a match happens.</p>
+  </div>
+
+  <!-- MAIN -->
+  <div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+      <small>CONVERSATION STREAM</small>
+      <h2>Recent messages</h2>
+
+      <div class="card">
+        <div>
+          <strong>Ayesha Khan → Sara Noor</strong>
+          <p>I checked your portfolio request. Share the breakpoint screenshots and I can suggest fixes.</p>
+        </div>
+        <div class="time">09:45<br>AM</div>
+      </div>
+
+      <div class="card">
+        <div>
+          <strong>Hassan Ali → Ayesha Khan</strong>
+          <p>Your event poster concept is solid. I would tighten the CTA and reduce the background texture.</p>
+        </div>
+        <div class="time">11:10<br>AM</div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+      <small>SEND MESSAGE</small>
+      <h2>Start a conversation</h2>
+
+      <label>To</label>
+      <select>
+        <option>Ayesha Khan</option>
+      </select>
+
+      <label>Message</label>
+      <textarea placeholder="Share support details, ask for files, or suggest next steps."></textarea>
+
+      <button>Send</button>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

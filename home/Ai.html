@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Center</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #e9e4da, #f3efe6);
+  padding: 30px;
+  color: #1f2d2b;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(135deg, #1b2c2a, #243d39);
+  color: white;
+  padding: 40px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.header small {
+  opacity: 0.7;
+  letter-spacing: 1px;
+}
+
+.header h1 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.header p {
+  opacity: 0.8;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -25px auto 30px;
+  width: 90%;
+  padding: 15px 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.6);
+  position: relative;
+  bottom: 30vh;
+  cursor: pointer;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  width: 35px;
+  height: 35px;
+  background: #1bbf9b;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+}
+
+.nav-links span {
+  margin-left: 20px;
+  font-size: 14px;
+}
+
+/* STATS */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: #f7f3ec;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.stat-card small {
+  color: #6c7a78;
+}
+
+/* RECOMMENDATIONS */
+.section {
+  background: #f7f3ec;
+  padding: 30px;
+  border-radius: 25px;
+}
+
+.section small {
+  color: #3c7c70;
+  letter-spacing: 1px;
+}
+
+.section h2 {
+  margin: 10px 0 20px;
+}
+
+/* LIST ITEM */
+.item {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.item h4 {
+  margin-bottom: 5px;
+}
+
+.item p {
+  font-size: 14px;
+  color: #6c7a78;
+}
+
+/* BADGES */
+.badges {
+  margin-top: 10px;
+}
+
+.badge {
+  display: inline-block;
+  background: #e3e1db;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-right: 8px;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <small>AI CENTER</small>
+  <h1>See what the platform intelligence is noticing.</h1>
+  <p>AI insights summarize demand trends, urgency signals, and recommendations.</p>
+</div>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="logo">
+    <div class="logo-box">H</div>
+    <strong>HelpHub AI</strong>
+  </div>
+  <div class="nav-links">
+    <a href="index.html"><span>Dashboard</span></a>
+    <a href="create-request.html"><span>Create Request</span></a>
+    <span><strong>AI Center</strong></span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat-card">
+    <small>TREND PULSE</small>
+    <h2>Web Development</h2>
+    <p>Most common support area based on requests.</p>
+  </div>
+
+  <div class="stat-card">
+    <small>URGENCY WATCH</small>
+    <h2>2</h2>
+    <p>High priority requests detected.</p>
+  </div>
+
+  <div class="stat-card">
+    <small>MENTOR POOL</small>
+    <h2>2</h2>
+    <p>Trusted helpers available.</p>
+  </div>
+</div>
+
+<!-- RECOMMENDATIONS -->
+<div class="section">
+  <small>AI RECOMMENDATIONS</small>
+  <h2>Requests needing attention</h2>
+
+  <div class="item">
+    <h4>Need help</h4>
+    <p>Web Development request with high urgency.</p>
+    <div class="badges">
+      <span class="badge">Web Development</span>
+      <span class="badge">High</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <h4>Portfolio responsive issue</h4>
+    <p>Layout breaks on tablets. Needs frontend help.</p>
+    <div class="badges">
+      <span class="badge">Web Development</span>
+      <span class="badge">High</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <h4>Figma poster feedback</h4>
+    <p>Improve spacing, hierarchy, and layout.</p>
+    <div class="badges">
+      <span class="badge">Design</span>
+      <span class="badge">Medium</span>
+    </div>
+  </div>
+
+  <div class="item">
+    <h4>Mock interview support</h4>
+    <p>Behavioral and frontend interview prep.</p>
+    <div class="badges">
+      <span class="badge">Career</span>
+      <span class="badge">Low</span>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

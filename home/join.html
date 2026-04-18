@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HelpHub UI</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #f3efe7, #e9e2d6);
+  padding: 30px 60px;
+  color: #222;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 42px;
+  height: 42px;
+  background: #1c9a84;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+/* MAIN CONTAINER */
+.container {
+  display: flex;
+  gap: 40px;
+}
+
+/* LEFT PANEL */
+.left {
+  flex: 1;
+  background: linear-gradient(135deg, #0c3d35, #062e28);
+  border-radius: 28px;
+  padding: 50px;
+  color: white;
+}
+
+.left h5 {
+  letter-spacing: 2px;
+  font-size: 12px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+
+.left h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.left p {
+  font-size: 16px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
+
+.left ul {
+  margin-top: 15px;
+  padding-left: 18px;
+}
+
+.left li {
+  margin-bottom: 12px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+/* RIGHT PANEL */
+.right {
+  width: 420px;
+  background: #f5f1ea;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.right h5 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #6f6f6f;
+  margin-bottom: 10px;
+}
+
+.right h2 {
+  font-size: 36px;
+  margin-bottom: 25px;
+}
+
+/* FORM */
+label {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #1b9c85, #2fbfa5);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div class="logo">
+    <div class="logo-icon">H</div>
+    <strong>HelpHub AI</strong>
+  </div>
+
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="explore.html">Explore</a>
+    <a href="leader-board.html">Leaderboard</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="left">
+    <h5>COMMUNITY ACCESS</h5>
+    <h1>Enter the support network.</h1>
+    <p>
+      Choose a demo identity, set your role, and jump into a multi-page product flow
+      designed for asking, offering, and tracking help with a premium interface.
+    </p>
+
+    <ul>
+      <li>Role-based entry for Need Help, Can Help, or Both</li>
+      <li>Direct path into dashboard, requests, AI Center, and community feed</li>
+      <li>Persistent demo session powered by LocalStorage</li>
+    </ul>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="right">
+    <h5>LOGIN / SIGNUP</h5>
+    <h2>Authenticate your community profile</h2>
+
+    <label>Select demo user</label>
+    <select>
+      <option>Ayesha Khan</option>
+    </select>
+
+    <label>Role selection</label>
+    <select>
+      <option>Both</option>
+    </select>
+
+    <div class="row">
+      <div style="flex:1;">
+        <label>Email</label>
+        <input type="email" value="community@helphub.ai"/>
+      </div>
+      <div style="flex:1;">
+        <label>Password</label>
+        <input type="password" value="12345678"/>
+      </div>
+    </div>
+
+   <a href="dashboard.html"> <button>Continue to dashboard</button> </a>
+  </div>
+
+</div>
+
+</body>
+</html>
